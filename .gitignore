@@ -1,0 +1,15 @@
+# Node dependencies (folder library lokal)
+node_modules/
+
+# File Environment Variable (rahasia koneksi DB)
+.env
+
+# Folder file upload fisik (opsional: agar file upload pengujian lokal tidak ikut terunggah ke GitHub)
+uploads/*
+!uploads/.gitkeep
+
+# Cache & log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
